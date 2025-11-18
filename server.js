@@ -70,13 +70,13 @@ fastify.post("/api/user", async (request, reply) => {
  * -----------------------------------------------------
  * Start the Fastify server
  * -----------------------------------------------------
- * Listens on port 5000 and allows external connections
+ * Listens on port 8000 and allows external connections
  * by setting host to "0.0.0.0"
  */
 const start = async () => {
     try {
-        await fastify.listen({ port: 5000, host: "0.0.0.0" });
-        fastify.log.info("🚀 Server running on http://localhost:5000");
+        await fastify.listen({ port: 8000, host: "0.0.0.0" });
+        fastify.log.info("🚀 Server running on http://localhost:8000");
     } catch (error) {
         fastify.log.error(error);
         process.exit(1);
